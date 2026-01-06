@@ -1,0 +1,14 @@
+D:\HW08_653120100120\cs\bin\Debug\net10.0\cs.exe
+D:\HW08_653120100120\cs\bin\Debug\net10.0\cs.deps.json
+D:\HW08_653120100120\cs\bin\Debug\net10.0\cs.runtimeconfig.json
+D:\HW08_653120100120\cs\bin\Debug\net10.0\cs.dll
+D:\HW08_653120100120\cs\bin\Debug\net10.0\cs.pdb
+D:\HW08_653120100120\cs\obj\Debug\net10.0\cs.GeneratedMSBuildEditorConfig.editorconfig
+D:\HW08_653120100120\cs\obj\Debug\net10.0\cs.AssemblyInfoInputs.cache
+D:\HW08_653120100120\cs\obj\Debug\net10.0\cs.AssemblyInfo.cs
+D:\HW08_653120100120\cs\obj\Debug\net10.0\cs.csproj.CoreCompileInputs.cache
+D:\HW08_653120100120\cs\obj\Debug\net10.0\cs.dll
+D:\HW08_653120100120\cs\obj\Debug\net10.0\refint\cs.dll
+D:\HW08_653120100120\cs\obj\Debug\net10.0\cs.pdb
+D:\HW08_653120100120\cs\obj\Debug\net10.0\cs.genruntimeconfig.cache
+D:\HW08_653120100120\cs\obj\Debug\net10.0\ref\cs.dll

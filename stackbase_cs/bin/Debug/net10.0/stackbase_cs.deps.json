@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "stackbase_cs/1.0.0": {
+        "runtime": {
+          "stackbase_cs.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "stackbase_cs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
